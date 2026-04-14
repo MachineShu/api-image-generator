@@ -1,0 +1,117 @@
+{
+  "header": {
+    "brand": "AI Image Studio",
+    "apiMart": "API Mart",
+    "guiJi": "GuiJi"
+  },
+  "hero": {
+    "eyebrow": "AI-Powered Workflow",
+    "title": "AI Image Studio",
+    "description": "Generate images from text prompts, transform existing images, or translate text within images into multiple languages — all powered by leading AI models from API Mart and GuiJi."
+  },
+  "config": {
+    "kicker": "Setup",
+    "title": "Configuration",
+    "statusRunning": "Running",
+    "statusReady": "Ready"
+  },
+  "apiKey": {
+    "label": "API Key",
+    "placeholder": "Enter your {provider} API key",
+    "hint": "Your key is stored in browser cookies and never sent to our server — it is forwarded directly to the provider API.",
+    "show": "Show",
+    "hide": "Hide"
+  },
+  "provider": {
+    "label": "Provider"
+  },
+  "mode": {
+    "label": "Mode",
+    "text2img": "Text-to-Image",
+    "text2imgDesc": "Generate images from text descriptions",
+    "img2img": "Image-to-Image",
+    "img2imgDesc": "Generate new images based on reference images"
+  },
+  "scene": {
+    "label": "Scene",
+    "general": "General",
+    "generalDesc": "Free-form prompt input",
+    "translation": "Image Translation",
+    "translationDesc": "Translate text within images"
+  },
+  "model": {
+    "label": "Model"
+  },
+  "prompt": {
+    "label": "Prompt",
+    "placeholder": "Describe the image you want to generate..."
+  },
+  "sourceLanguage": {
+    "label": "Source Language",
+    "auto": "Auto-detect"
+  },
+  "targetLanguages": {
+    "label": "Target Languages",
+    "selected": "{count} language(s) selected",
+    "selectPlaceholder": "Select target languages...",
+    "searchPlaceholder": "Search languages...",
+    "noResults": "No languages found"
+  },
+  "personalization": {
+    "label": "Personalization (optional)",
+    "placeholder": "Any additional instructions for translation style, tone, etc."
+  },
+  "imageUrls": {
+    "label": "Source Image URLs",
+    "upTo": "Up to {max}",
+    "placeholder": "https://example.com/source-{index}.png",
+    "remove": "Remove",
+    "addAnother": "Add Another Image URL"
+  },
+  "summary": {
+    "mode": "Mode",
+    "scene": "Scene",
+    "jobs": "Jobs"
+  },
+  "submit": {
+    "generating": "Generating...",
+    "start": "Start Generation"
+  },
+  "results": {
+    "kicker": "Results",
+    "title": "Output Cards",
+    "waiting": "Waiting for input",
+    "groups": "{count} groups",
+    "group": "{count} group",
+    "emptyTitle": "Results will appear here",
+    "emptyDesc": "Configure your provider, mode, scene, and model on the left, then click \"Start Generation\" to begin.",
+    "sourceAndResults": "Source & Results",
+    "resultsOnly": "Results",
+    "cards": "{count} cards",
+    "card": "{count} card",
+    "generating": "Generating",
+    "done": "Done",
+    "failed": "Failed",
+    "idle": "Idle",
+    "loadingText": "Job submitted. Waiting for the model to respond...",
+    "elapsed": "Elapsed {time}",
+    "download": "Download",
+    "generated": "Generated"
+  },
+  "preview": {
+    "compare": "Compare",
+    "normalView": "Normal View",
+    "download": "Download",
+    "close": "Close",
+    "before": "Before",
+    "after": "After"
+  },
+  "errors": {
+    "missingApiKey": "Please enter your {provider} API key above.",
+    "noImageUrl": "Please enter at least 1 image URL.",
+    "invalidUrl": "One or more image URLs are invalid.",
+    "noPrompt": "Please enter a prompt.",
+    "noTargetLang": "Please select at least 1 target language."
+  },
+  "finished": "Finished: {ok} success, {fail} failed, concurrency {concurrency}."
+}

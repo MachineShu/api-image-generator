@@ -1,0 +1,117 @@
+{
+  "header": {
+    "brand": "AI Image Studio",
+    "apiMart": "API Mart",
+    "guiJi": "GuiJi"
+  },
+  "hero": {
+    "eyebrow": "AI 驱动工作流",
+    "title": "AI 图像工作室",
+    "description": "通过文字提示生成图像、转换现有图像，或将图像中的文字翻译成多种语言 —— 由 API Mart 和 GuiJi 的领先 AI 模型驱动。"
+  },
+  "config": {
+    "kicker": "设置",
+    "title": "配置",
+    "statusRunning": "运行中",
+    "statusReady": "就绪"
+  },
+  "apiKey": {
+    "label": "API 密钥",
+    "placeholder": "请输入您的 {provider} API 密钥",
+    "hint": "您的密钥存储在浏览器 Cookie 中，不会发送到我们的服务器 —— 它直接转发给供应商 API。",
+    "show": "显示",
+    "hide": "隐藏"
+  },
+  "provider": {
+    "label": "供应商"
+  },
+  "mode": {
+    "label": "模式",
+    "text2img": "文生图",
+    "text2imgDesc": "通过文字描述生成图像",
+    "img2img": "图生图",
+    "img2imgDesc": "基于参考图像生成新图像"
+  },
+  "scene": {
+    "label": "场景",
+    "general": "通用",
+    "generalDesc": "自由输入提示词",
+    "translation": "图像翻译",
+    "translationDesc": "翻译图像中的文字"
+  },
+  "model": {
+    "label": "模型"
+  },
+  "prompt": {
+    "label": "提示词",
+    "placeholder": "描述您想要生成的图像..."
+  },
+  "sourceLanguage": {
+    "label": "源语言",
+    "auto": "自动识别"
+  },
+  "targetLanguages": {
+    "label": "目标语言",
+    "selected": "已选择 {count} 种语言",
+    "selectPlaceholder": "选择目标语言...",
+    "searchPlaceholder": "搜索语言...",
+    "noResults": "未找到语言"
+  },
+  "personalization": {
+    "label": "个性化设置（可选）",
+    "placeholder": "翻译风格、语气等附加说明..."
+  },
+  "imageUrls": {
+    "label": "源图像 URL",
+    "upTo": "最多 {max} 张",
+    "placeholder": "https://example.com/source-{index}.png",
+    "remove": "移除",
+    "addAnother": "添加图像 URL"
+  },
+  "summary": {
+    "mode": "模式",
+    "scene": "场景",
+    "jobs": "任务数"
+  },
+  "submit": {
+    "generating": "生成中...",
+    "start": "开始生成"
+  },
+  "results": {
+    "kicker": "结果",
+    "title": "输出卡片",
+    "waiting": "等待输入",
+    "groups": "{count} 组",
+    "group": "{count} 组",
+    "emptyTitle": "结果将在此显示",
+    "emptyDesc": "在左侧配置供应商、模式、场景和模型，然后点击「开始生成」。",
+    "sourceAndResults": "源图 & 结果",
+    "resultsOnly": "结果",
+    "cards": "{count} 张卡片",
+    "card": "{count} 张卡片",
+    "generating": "生成中",
+    "done": "完成",
+    "failed": "失败",
+    "idle": "空闲",
+    "loadingText": "任务已提交，等待模型响应...",
+    "elapsed": "耗时 {time}",
+    "download": "下载",
+    "generated": "已生成"
+  },
+  "preview": {
+    "compare": "对比",
+    "normalView": "普通视图",
+    "download": "下载",
+    "close": "关闭",
+    "before": "之前",
+    "after": "之后"
+  },
+  "errors": {
+    "missingApiKey": "请在上方输入您的 {provider} API 密钥。",
+    "noImageUrl": "请输入至少 1 个图像 URL。",
+    "invalidUrl": "一个或多个图像 URL 无效。",
+    "noPrompt": "请输入提示词。",
+    "noTargetLang": "请选择至少 1 种目标语言。"
+  },
+  "finished": "完成：{ok} 成功，{fail} 失败，并发 {concurrency}。"
+}
